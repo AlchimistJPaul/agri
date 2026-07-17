@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environnement virtuel
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Images et orthophotos
+*.tif
+*.tiff
+*.aux.xml
+
+# Données volumineuses
+*.bin
+*.db
+*.ply
+*.mvs
+
+# Modèles IA
+*.pth
+*.pkl
+*.joblib
+*.h5
+*.csv
+sortie.csv
+# Données générées
+outputs/
+resultats_analyse/
+resultats_classification/
+mission/
+test5/
+oup1/
+
+# Journaux
+*.log

@@ -1,0 +1,21 @@
+numpy
+scipy
+pandas
+matplotlib
+scikit-image
+scikit-learn
+opencv-python
+tqdm
+rich
+pillow
+
+# Photogrammétrie / 3D
+pycolmap
+open3d
+
+# Géospatial (GDAL doit déjà être installé via conda)
+rasterio
+geopandas
+fiona
+shapely
+pyproj

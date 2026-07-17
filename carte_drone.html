@@ -1,0 +1,1912 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_737cbdda7707d0849d9a9c8218cfb4c8 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.5/d3.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/ljagis/leaflet-measure@2.1.7/dist/leaflet-measure.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ljagis/leaflet-measure@2.1.7/dist/leaflet-measure.min.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_737cbdda7707d0849d9a9c8218cfb4c8" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_737cbdda7707d0849d9a9c8218cfb4c8 = L.map(
+                "map_737cbdda7707d0849d9a9c8218cfb4c8",
+                {
+                    center: [7.529737916666667, 80.44063783333334],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 19,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_4cc9dd1fa92d6083c874a20937355831 = L.tileLayer(
+                "https://mt1.google.com/vt/lyrs=y\u0026x={x}\u0026y={y}\u0026z={z}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "\u00a9 Google",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4cc9dd1fa92d6083c874a20937355831.addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var tile_layer_3173ae0eda5f44453d62362baae257dc = L.tileLayer(
+                "https://mt1.google.com/vt/lyrs=s\u0026x={x}\u0026y={y}\u0026z={z}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "\u00a9 Google",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_3173ae0eda5f44453d62362baae257dc.addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var tile_layer_9bcaf45fabf0069f6353ce81aba6a6ef = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "ESRI",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9bcaf45fabf0069f6353ce81aba6a6ef.addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var tile_layer_c243bce0e61c2f49630a583eea5b4765 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c243bce0e61c2f49630a583eea5b4765.addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var marker_cluster_6348814d6742e68d37b6571f52ef90c9 = L.markerClusterGroup(
+                {
+  "maxClusterRadius": 30,
+  "disableClusteringAtZoom": 17,
+}
+            );
+        
+    
+            var marker_e24888f65be84acede083b4620708200 = L.marker(
+                [7.529737916666667, 80.44063783333334],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_a4f2a2cfc5f77e79a5d1e20b6f85c633 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_0a4298b9ec0d79e1bc0b7a94f8f8da76 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1ad9627eae1bdd8232a1c7e29f9c956d = $(`<div id="html_1ad9627eae1bdd8232a1c7e29f9c956d" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123320_0001_D.JPG</b><br>         🎯 Point #1<br>         📍 Lat: 7.529738<br>         📍 Lon: 80.440638<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:33:20<br></div></div>`)[0];
+                popup_0a4298b9ec0d79e1bc0b7a94f8f8da76.setContent(html_1ad9627eae1bdd8232a1c7e29f9c956d);
+            
+        
+
+        marker_e24888f65be84acede083b4620708200.bindPopup(popup_0a4298b9ec0d79e1bc0b7a94f8f8da76)
+        ;
+
+        
+    
+    
+            marker_e24888f65be84acede083b4620708200.bindTooltip(
+                `<div>
+                     #1 - DJI_20230814123320_0001_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e24888f65be84acede083b4620708200.setIcon(icon_a4f2a2cfc5f77e79a5d1e20b6f85c633);
+            
+    
+            var marker_197391390413aaef4635c35c681020ed = L.marker(
+                [7.529833472222222, 80.44062613888889],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_7d2571e09c9145e306f2d772c1c6fa62 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_4f1473f91c26e5ac7515886b70602ef6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e3366bfe6ad1b6dbc5142659450f0991 = $(`<div id="html_e3366bfe6ad1b6dbc5142659450f0991" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123327_0003_D.JPG</b><br>         🎯 Point #2<br>         📍 Lat: 7.529833<br>         📍 Lon: 80.440626<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:33:27<br></div></div>`)[0];
+                popup_4f1473f91c26e5ac7515886b70602ef6.setContent(html_e3366bfe6ad1b6dbc5142659450f0991);
+            
+        
+
+        marker_197391390413aaef4635c35c681020ed.bindPopup(popup_4f1473f91c26e5ac7515886b70602ef6)
+        ;
+
+        
+    
+    
+            marker_197391390413aaef4635c35c681020ed.bindTooltip(
+                `<div>
+                     #2 - DJI_20230814123327_0003_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_197391390413aaef4635c35c681020ed.setIcon(icon_7d2571e09c9145e306f2d772c1c6fa62);
+            
+    
+            var marker_a7f2dbf53e63e3b3b1a6890ff348fc4f = L.marker(
+                [7.5299307777777775, 80.44061388888889],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_7e573d3cfa74114f167c440829fb1265 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_0fd59ac6fca2bd167ce4e54863bc0e2a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b455c34b76ffd04a3b2bbc6a86f5d112 = $(`<div id="html_b455c34b76ffd04a3b2bbc6a86f5d112" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123334_0005_D.JPG</b><br>         🎯 Point #3<br>         📍 Lat: 7.529931<br>         📍 Lon: 80.440614<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:33:34<br></div></div>`)[0];
+                popup_0fd59ac6fca2bd167ce4e54863bc0e2a.setContent(html_b455c34b76ffd04a3b2bbc6a86f5d112);
+            
+        
+
+        marker_a7f2dbf53e63e3b3b1a6890ff348fc4f.bindPopup(popup_0fd59ac6fca2bd167ce4e54863bc0e2a)
+        ;
+
+        
+    
+    
+            marker_a7f2dbf53e63e3b3b1a6890ff348fc4f.bindTooltip(
+                `<div>
+                     #3 - DJI_20230814123334_0005_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a7f2dbf53e63e3b3b1a6890ff348fc4f.setIcon(icon_7e573d3cfa74114f167c440829fb1265);
+            
+    
+            var marker_7be1d15e5f0d3863c27114b3f74230fa = L.marker(
+                [7.529977388888889, 80.44060780555556],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_40268371f53ce14132a141485dc95b0e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_fa455709de4d986cb8aba1e2f5910114 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ba54d0d7feb8797cd0bfa8599e181ac1 = $(`<div id="html_ba54d0d7feb8797cd0bfa8599e181ac1" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123338_0006_D.JPG</b><br>         🎯 Point #4<br>         📍 Lat: 7.529977<br>         📍 Lon: 80.440608<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:33:38<br></div></div>`)[0];
+                popup_fa455709de4d986cb8aba1e2f5910114.setContent(html_ba54d0d7feb8797cd0bfa8599e181ac1);
+            
+        
+
+        marker_7be1d15e5f0d3863c27114b3f74230fa.bindPopup(popup_fa455709de4d986cb8aba1e2f5910114)
+        ;
+
+        
+    
+    
+            marker_7be1d15e5f0d3863c27114b3f74230fa.bindTooltip(
+                `<div>
+                     #4 - DJI_20230814123338_0006_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7be1d15e5f0d3863c27114b3f74230fa.setIcon(icon_40268371f53ce14132a141485dc95b0e);
+            
+    
+            var marker_22b7a8fadc2f88ecce8e03a9ece11be5 = L.marker(
+                [7.529881861111111, 80.44061980555556],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_9e4df10bf6e6ec56c72498752e7900be = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_3cc0baa89b2d6ea5536adb675263527a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_89beaba52e7dba82ce9796812374cba7 = $(`<div id="html_89beaba52e7dba82ce9796812374cba7" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123330_0004_D.JPG</b><br>         🎯 Point #5<br>         📍 Lat: 7.529882<br>         📍 Lon: 80.440620<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:33:30<br></div></div>`)[0];
+                popup_3cc0baa89b2d6ea5536adb675263527a.setContent(html_89beaba52e7dba82ce9796812374cba7);
+            
+        
+
+        marker_22b7a8fadc2f88ecce8e03a9ece11be5.bindPopup(popup_3cc0baa89b2d6ea5536adb675263527a)
+        ;
+
+        
+    
+    
+            marker_22b7a8fadc2f88ecce8e03a9ece11be5.bindTooltip(
+                `<div>
+                     #5 - DJI_20230814123330_0004_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_22b7a8fadc2f88ecce8e03a9ece11be5.setIcon(icon_9e4df10bf6e6ec56c72498752e7900be);
+            
+    
+            var marker_280bdb61099350664e9cdc5402324698 = L.marker(
+                [7.52978475, 80.44063241666667],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_92ac68aeed0f96d97c7ae4a78658e631 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_91431b27d5ebbe3de10bc4103614bcbd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2d5c3ea83d0567f85b2c6531c9143d0a = $(`<div id="html_2d5c3ea83d0567f85b2c6531c9143d0a" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123323_0002_D.JPG</b><br>         🎯 Point #6<br>         📍 Lat: 7.529785<br>         📍 Lon: 80.440632<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:33:23<br></div></div>`)[0];
+                popup_91431b27d5ebbe3de10bc4103614bcbd.setContent(html_2d5c3ea83d0567f85b2c6531c9143d0a);
+            
+        
+
+        marker_280bdb61099350664e9cdc5402324698.bindPopup(popup_91431b27d5ebbe3de10bc4103614bcbd)
+        ;
+
+        
+    
+    
+            marker_280bdb61099350664e9cdc5402324698.bindTooltip(
+                `<div>
+                     #6 - DJI_20230814123323_0002_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_280bdb61099350664e9cdc5402324698.setIcon(icon_92ac68aeed0f96d97c7ae4a78658e631);
+            
+    
+            var marker_ed2de99b8f07940d5fb3be15c13dbabf = L.marker(
+                [7.530025916666666, 80.44060188888889],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_32f24009e80e5c747338f7ae13d5d850 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_1911b31c3fb581e68af155650ca13700 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a1a3a2cd62797f3eb7f64ef0b440881e = $(`<div id="html_a1a3a2cd62797f3eb7f64ef0b440881e" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123341_0007_D.JPG</b><br>         🎯 Point #7<br>         📍 Lat: 7.530026<br>         📍 Lon: 80.440602<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:33:41<br></div></div>`)[0];
+                popup_1911b31c3fb581e68af155650ca13700.setContent(html_a1a3a2cd62797f3eb7f64ef0b440881e);
+            
+        
+
+        marker_ed2de99b8f07940d5fb3be15c13dbabf.bindPopup(popup_1911b31c3fb581e68af155650ca13700)
+        ;
+
+        
+    
+    
+            marker_ed2de99b8f07940d5fb3be15c13dbabf.bindTooltip(
+                `<div>
+                     #7 - DJI_20230814123341_0007_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ed2de99b8f07940d5fb3be15c13dbabf.setIcon(icon_32f24009e80e5c747338f7ae13d5d850);
+            
+    
+            var marker_e52ce4fd4acacb8c3500159fbc0569d7 = L.marker(
+                [7.530048083333333, 80.44050580555556],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_5acc2a225c4dcd21a91951ceb748da96 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_8d39da3841a77c668819c01776ac3310 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_880107a0135247d8daa65bf8e84ba8c1 = $(`<div id="html_880107a0135247d8daa65bf8e84ba8c1" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123352_0010_D.JPG</b><br>         🎯 Point #8<br>         📍 Lat: 7.530048<br>         📍 Lon: 80.440506<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:33:52<br></div></div>`)[0];
+                popup_8d39da3841a77c668819c01776ac3310.setContent(html_880107a0135247d8daa65bf8e84ba8c1);
+            
+        
+
+        marker_e52ce4fd4acacb8c3500159fbc0569d7.bindPopup(popup_8d39da3841a77c668819c01776ac3310)
+        ;
+
+        
+    
+    
+            marker_e52ce4fd4acacb8c3500159fbc0569d7.bindTooltip(
+                `<div>
+                     #8 - DJI_20230814123352_0010_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e52ce4fd4acacb8c3500159fbc0569d7.setIcon(icon_5acc2a225c4dcd21a91951ceb748da96);
+            
+    
+            var marker_c1a91ade6866974900342067f7d74fb2 = L.marker(
+                [7.530068555555555, 80.44058727777778],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_b8c0ccdece393911276a94208cb7cd29 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_ecddc544eb2096943ba685877caa8c96 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_68564575228fc955d721caef372624ab = $(`<div id="html_68564575228fc955d721caef372624ab" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123345_0008_D.JPG</b><br>         🎯 Point #9<br>         📍 Lat: 7.530069<br>         📍 Lon: 80.440587<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:33:45<br></div></div>`)[0];
+                popup_ecddc544eb2096943ba685877caa8c96.setContent(html_68564575228fc955d721caef372624ab);
+            
+        
+
+        marker_c1a91ade6866974900342067f7d74fb2.bindPopup(popup_ecddc544eb2096943ba685877caa8c96)
+        ;
+
+        
+    
+    
+            marker_c1a91ade6866974900342067f7d74fb2.bindTooltip(
+                `<div>
+                     #9 - DJI_20230814123345_0008_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c1a91ade6866974900342067f7d74fb2.setIcon(icon_b8c0ccdece393911276a94208cb7cd29);
+            
+    
+            var marker_b77b5965c9c4ac8e74ddbb421e615700 = L.marker(
+                [7.530000416666667, 80.44050819444445],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_9d5876fbd9ae8d7e5e5218588cb5a2b7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_3680f912a633ee4d685fe7334bc6496c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a442528982e2eaad1e9fff117364c45c = $(`<div id="html_a442528982e2eaad1e9fff117364c45c" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123355_0011_D.JPG</b><br>         🎯 Point #10<br>         📍 Lat: 7.530000<br>         📍 Lon: 80.440508<br>         ⛰ Alt: 44.1 m<br>📅 2023-08-14T12:33:55<br></div></div>`)[0];
+                popup_3680f912a633ee4d685fe7334bc6496c.setContent(html_a442528982e2eaad1e9fff117364c45c);
+            
+        
+
+        marker_b77b5965c9c4ac8e74ddbb421e615700.bindPopup(popup_3680f912a633ee4d685fe7334bc6496c)
+        ;
+
+        
+    
+    
+            marker_b77b5965c9c4ac8e74ddbb421e615700.bindTooltip(
+                `<div>
+                     #10 - DJI_20230814123355_0011_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b77b5965c9c4ac8e74ddbb421e615700.setIcon(icon_9d5876fbd9ae8d7e5e5218588cb5a2b7);
+            
+    
+            var marker_e82e17d317451bb1b04a193f59846c8b = L.marker(
+                [7.530072972222222, 80.44054094444445],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_ec2b6a390571b2899e0af050e4e8b4a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_425cfee6f113ddc4264e01fed37cdee2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7bf1722852fa7c5aef8355cf78b8394d = $(`<div id="html_7bf1722852fa7c5aef8355cf78b8394d" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123348_0009_D.JPG</b><br>         🎯 Point #11<br>         📍 Lat: 7.530073<br>         📍 Lon: 80.440541<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:33:48<br></div></div>`)[0];
+                popup_425cfee6f113ddc4264e01fed37cdee2.setContent(html_7bf1722852fa7c5aef8355cf78b8394d);
+            
+        
+
+        marker_e82e17d317451bb1b04a193f59846c8b.bindPopup(popup_425cfee6f113ddc4264e01fed37cdee2)
+        ;
+
+        
+    
+    
+            marker_e82e17d317451bb1b04a193f59846c8b.bindTooltip(
+                `<div>
+                     #11 - DJI_20230814123348_0009_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e82e17d317451bb1b04a193f59846c8b.setIcon(icon_ec2b6a390571b2899e0af050e4e8b4a5);
+            
+    
+            var marker_f6c28782761bc7aacbf1a83ef4b76909 = L.marker(
+                [7.529903388888889, 80.44051936111111],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_8048b58a1e9376ced15712443f7762c5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_5181049c9eaae1597f307323a5f3c460 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_810efcd030a7c7a4ce1fe72be3ce4798 = $(`<div id="html_810efcd030a7c7a4ce1fe72be3ce4798" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123403_0013_D.JPG</b><br>         🎯 Point #12<br>         📍 Lat: 7.529903<br>         📍 Lon: 80.440519<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:34:03<br></div></div>`)[0];
+                popup_5181049c9eaae1597f307323a5f3c460.setContent(html_810efcd030a7c7a4ce1fe72be3ce4798);
+            
+        
+
+        marker_f6c28782761bc7aacbf1a83ef4b76909.bindPopup(popup_5181049c9eaae1597f307323a5f3c460)
+        ;
+
+        
+    
+    
+            marker_f6c28782761bc7aacbf1a83ef4b76909.bindTooltip(
+                `<div>
+                     #12 - DJI_20230814123403_0013_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f6c28782761bc7aacbf1a83ef4b76909.setIcon(icon_8048b58a1e9376ced15712443f7762c5);
+            
+    
+            var marker_eb6ee5684cc5041784a7c19e46f0a3d4 = L.marker(
+                [7.529808333333333, 80.44053075000001],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_fe662d6e2c5d6b4a02ced36a33400e3d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_18ccffd3d2e10ccf218d9490609524e3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5cd908979ad86235494ba7e29aa8348f = $(`<div id="html_5cd908979ad86235494ba7e29aa8348f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123410_0015_D.JPG</b><br>         🎯 Point #13<br>         📍 Lat: 7.529808<br>         📍 Lon: 80.440531<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:34:10<br></div></div>`)[0];
+                popup_18ccffd3d2e10ccf218d9490609524e3.setContent(html_5cd908979ad86235494ba7e29aa8348f);
+            
+        
+
+        marker_eb6ee5684cc5041784a7c19e46f0a3d4.bindPopup(popup_18ccffd3d2e10ccf218d9490609524e3)
+        ;
+
+        
+    
+    
+            marker_eb6ee5684cc5041784a7c19e46f0a3d4.bindTooltip(
+                `<div>
+                     #13 - DJI_20230814123410_0015_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_eb6ee5684cc5041784a7c19e46f0a3d4.setIcon(icon_fe662d6e2c5d6b4a02ced36a33400e3d);
+            
+    
+            var marker_90bf7a03ab1adbf52cc12789648cb5c6 = L.marker(
+                [7.529951777777778, 80.44051380555555],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_9520ceaf448bf61e913d504faa000d93 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_4f900dd2d21831f64c5972deb029fb0e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_13072601ff95445a1660ab5ef38bb631 = $(`<div id="html_13072601ff95445a1660ab5ef38bb631" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123359_0012_D.JPG</b><br>         🎯 Point #14<br>         📍 Lat: 7.529952<br>         📍 Lon: 80.440514<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:33:59<br></div></div>`)[0];
+                popup_4f900dd2d21831f64c5972deb029fb0e.setContent(html_13072601ff95445a1660ab5ef38bb631);
+            
+        
+
+        marker_90bf7a03ab1adbf52cc12789648cb5c6.bindPopup(popup_4f900dd2d21831f64c5972deb029fb0e)
+        ;
+
+        
+    
+    
+            marker_90bf7a03ab1adbf52cc12789648cb5c6.bindTooltip(
+                `<div>
+                     #14 - DJI_20230814123359_0012_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_90bf7a03ab1adbf52cc12789648cb5c6.setIcon(icon_9520ceaf448bf61e913d504faa000d93);
+            
+    
+            var marker_e70d63bb83842e17831be845d0f6ad84 = L.marker(
+                [7.5297236666666665, 80.44054],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_61d93155383f1917b0eabcfba451dfc5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_45be867eba12603e3c942984ca702c47 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ff2293ac7f2e6e395dbc22b9233acc61 = $(`<div id="html_ff2293ac7f2e6e395dbc22b9233acc61" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123417_0017_D.JPG</b><br>         🎯 Point #15<br>         📍 Lat: 7.529724<br>         📍 Lon: 80.440540<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:34:17<br></div></div>`)[0];
+                popup_45be867eba12603e3c942984ca702c47.setContent(html_ff2293ac7f2e6e395dbc22b9233acc61);
+            
+        
+
+        marker_e70d63bb83842e17831be845d0f6ad84.bindPopup(popup_45be867eba12603e3c942984ca702c47)
+        ;
+
+        
+    
+    
+            marker_e70d63bb83842e17831be845d0f6ad84.bindTooltip(
+                `<div>
+                     #15 - DJI_20230814123417_0017_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e70d63bb83842e17831be845d0f6ad84.setIcon(icon_61d93155383f1917b0eabcfba451dfc5);
+            
+    
+            var marker_9960d2269d61bc3688d3e592dce4a3f1 = L.marker(
+                [7.5298568333333336, 80.44052486111111],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_845b8448f4157aa8e157386e95eddb7e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_38e546c27ec442fb311650bc861f71d8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_451a7e372d9355f88854a0420eb3a96b = $(`<div id="html_451a7e372d9355f88854a0420eb3a96b" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123406_0014_D.JPG</b><br>         🎯 Point #16<br>         📍 Lat: 7.529857<br>         📍 Lon: 80.440525<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:34:06<br></div></div>`)[0];
+                popup_38e546c27ec442fb311650bc861f71d8.setContent(html_451a7e372d9355f88854a0420eb3a96b);
+            
+        
+
+        marker_9960d2269d61bc3688d3e592dce4a3f1.bindPopup(popup_38e546c27ec442fb311650bc861f71d8)
+        ;
+
+        
+    
+    
+            marker_9960d2269d61bc3688d3e592dce4a3f1.bindTooltip(
+                `<div>
+                     #16 - DJI_20230814123406_0014_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9960d2269d61bc3688d3e592dce4a3f1.setIcon(icon_845b8448f4157aa8e157386e95eddb7e);
+            
+    
+            var marker_50979e6e96208892dd0a33e79a7e03fa = L.marker(
+                [7.529760444444444, 80.44053652777778],
+                {
+}
+            ).addTo(marker_cluster_6348814d6742e68d37b6571f52ef90c9);
+        
+    
+            var icon_8b75c1151d24c0524a2ecbd501cf1d10 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [8, 8],
+}
+            );
+        
+    
+        var popup_7253c017cae597e14c87cac12882688b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c363346498f60bfb011757396d582625 = $(`<div id="html_c363346498f60bfb011757396d582625" style="width: 100.0%; height: 100.0%;">         <div style="font-family: monospace; min-width: 200px;">         <b>DJI_20230814123413_0016_D.JPG</b><br>         🎯 Point #17<br>         📍 Lat: 7.529760<br>         📍 Lon: 80.440537<br>         ⛰ Alt: 44.0 m<br>📅 2023-08-14T12:34:13<br></div></div>`)[0];
+                popup_7253c017cae597e14c87cac12882688b.setContent(html_c363346498f60bfb011757396d582625);
+            
+        
+
+        marker_50979e6e96208892dd0a33e79a7e03fa.bindPopup(popup_7253c017cae597e14c87cac12882688b)
+        ;
+
+        
+    
+    
+            marker_50979e6e96208892dd0a33e79a7e03fa.bindTooltip(
+                `<div>
+                     #17 - DJI_20230814123413_0016_D.JPG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_50979e6e96208892dd0a33e79a7e03fa.setIcon(icon_8b75c1151d24c0524a2ecbd501cf1d10);
+            
+    
+            marker_cluster_6348814d6742e68d37b6571f52ef90c9.addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var poly_line_dd981231ec4769f666e09d305294ad4d = L.polyline(
+                [[7.529737916666667, 80.44063783333334], [7.529833472222222, 80.44062613888889]],
+                {"bubblingMouseEvents": true, "color": "#778750", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#778750", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_dd981231ec4769f666e09d305294ad4d.bindTooltip(
+                `<div>
+                     Segment 1 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_1a871045328ad790ebbc690e41c1a355 = L.polyline(
+                [[7.529833472222222, 80.44062613888889], [7.5299307777777775, 80.44061388888889]],
+                {"bubblingMouseEvents": true, "color": "#609e50", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#609e50", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_1a871045328ad790ebbc690e41c1a355.bindTooltip(
+                `<div>
+                     Segment 2 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_4085b3323155c5685e534f8634d4f627 = L.polyline(
+                [[7.5299307777777775, 80.44061388888889], [7.529977388888889, 80.44060780555556]],
+                {"bubblingMouseEvents": true, "color": "#8d7150", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#8d7150", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_4085b3323155c5685e534f8634d4f627.bindTooltip(
+                `<div>
+                     Segment 3 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_34be0310ed9a954e21fdfdb6de43bcbc = L.polyline(
+                [[7.529977388888889, 80.44060780555556], [7.529881861111111, 80.44061980555556]],
+                {"bubblingMouseEvents": true, "color": "#a35b50", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#a35b50", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_34be0310ed9a954e21fdfdb6de43bcbc.bindTooltip(
+                `<div>
+                     Segment 4 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_1f912c9e36dc19cedafefe02b727d623 = L.polyline(
+                [[7.529881861111111, 80.44061980555556], [7.52978475, 80.44063241666667]],
+                {"bubblingMouseEvents": true, "color": "#5ba350", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#5ba350", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_1f912c9e36dc19cedafefe02b727d623.bindTooltip(
+                `<div>
+                     Segment 5 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_8044cbd039c00fef6c557d785ca3cd85 = L.polyline(
+                [[7.52978475, 80.44063241666667], [7.530025916666666, 80.44060188888889]],
+                {"bubblingMouseEvents": true, "color": "#699550", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#699550", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_8044cbd039c00fef6c557d785ca3cd85.bindTooltip(
+                `<div>
+                     Segment 6 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_c3fced46350df6b79a4320765a79372e = L.polyline(
+                [[7.530025916666666, 80.44060188888889], [7.530048083333333, 80.44050580555556]],
+                {"bubblingMouseEvents": true, "color": "#8c7250", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#8c7250", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_c3fced46350df6b79a4320765a79372e.bindTooltip(
+                `<div>
+                     Segment 7 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_919719146535b4150e2b084fc1677ed7 = L.polyline(
+                [[7.530048083333333, 80.44050580555556], [7.530068555555555, 80.44058727777778]],
+                {"bubblingMouseEvents": true, "color": "#619d50", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#619d50", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_919719146535b4150e2b084fc1677ed7.bindTooltip(
+                `<div>
+                     Segment 8 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_c42aaa625defd628f9cc68e462025ea1 = L.polyline(
+                [[7.530068555555555, 80.44058727777778], [7.530000416666667, 80.44050819444445]],
+                {"bubblingMouseEvents": true, "color": "#be4050", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#be4050", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_c42aaa625defd628f9cc68e462025ea1.bindTooltip(
+                `<div>
+                     Segment 9 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_c9f88e55b90a0470869861b9d27cb198 = L.polyline(
+                [[7.530000416666667, 80.44050819444445], [7.530072972222222, 80.44054094444445]],
+                {"bubblingMouseEvents": true, "color": "#a35b50", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#a35b50", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_c9f88e55b90a0470869861b9d27cb198.bindTooltip(
+                `<div>
+                     Segment 10 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_56c07e5e1e23e4f02867790acc7b0086 = L.polyline(
+                [[7.530072972222222, 80.44054094444445], [7.529903388888889, 80.44051936111111]],
+                {"bubblingMouseEvents": true, "color": "#38c650", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#38c650", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_56c07e5e1e23e4f02867790acc7b0086.bindTooltip(
+                `<div>
+                     Segment 11 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_5e00ae5bd743cb10e5b19d8efda1477b = L.polyline(
+                [[7.529903388888889, 80.44051936111111], [7.529808333333333, 80.44053075000001]],
+                {"bubblingMouseEvents": true, "color": "#7a8450", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#7a8450", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_5e00ae5bd743cb10e5b19d8efda1477b.bindTooltip(
+                `<div>
+                     Segment 12 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_8d7a315309f27cccd5ab5fbf914fb2d7 = L.polyline(
+                [[7.529808333333333, 80.44053075000001], [7.529951777777778, 80.44051380555555]],
+                {"bubblingMouseEvents": true, "color": "#c93550", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#c93550", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_8d7a315309f27cccd5ab5fbf914fb2d7.bindTooltip(
+                `<div>
+                     Segment 13 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_88f82e4be3627bf005c5cdde942267d4 = L.polyline(
+                [[7.529951777777778, 80.44051380555555], [7.5297236666666665, 80.44054]],
+                {"bubblingMouseEvents": true, "color": "#956950", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#956950", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_88f82e4be3627bf005c5cdde942267d4.bindTooltip(
+                `<div>
+                     Segment 14 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_a8ab907b52948432c3d1955f98254348 = L.polyline(
+                [[7.5297236666666665, 80.44054], [7.5298568333333336, 80.44052486111111]],
+                {"bubblingMouseEvents": true, "color": "#649a50", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#649a50", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_a8ab907b52948432c3d1955f98254348.bindTooltip(
+                `<div>
+                     Segment 15 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_0490872cf207cfdc011159666db0f11f = L.polyline(
+                [[7.5298568333333336, 80.44052486111111], [7.529760444444444, 80.44053652777778]],
+                {"bubblingMouseEvents": true, "color": "#798550", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#798550", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            poly_line_0490872cf207cfdc011159666db0f11f.bindTooltip(
+                `<div>
+                     Segment 16 → Alt moy. 44 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+    var color_map_79fffbaec4178be577c1669ca3e0c415 = {};
+
+    
+    color_map_79fffbaec4178be577c1669ca3e0c415.color = d3.scale.threshold()
+              .domain([43.977, 43.97716232464929, 43.977324649298595, 43.97748697394789, 43.97764929859719, 43.97781162324649, 43.97797394789579, 43.978136272545086, 43.97829859719439, 43.978460921843684, 43.97862324649298, 43.97878557114228, 43.97894789579158, 43.97911022044088, 43.979272545090176, 43.97943486973948, 43.979597194388774, 43.979759519038076, 43.97992184368737, 43.98008416833667, 43.98024649298597, 43.980408817635265, 43.98057114228457, 43.98073346693386, 43.980895791583166, 43.98105811623246, 43.98122044088176, 43.98138276553106, 43.981545090180354, 43.98170741482966, 43.98186973947895, 43.982032064128255, 43.98219438877755, 43.98235671342685, 43.98251903807615, 43.98268136272545, 43.982843687374746, 43.98300601202404, 43.983168336673344, 43.98333066132264, 43.98349298597194, 43.98365531062124, 43.98381763527054, 43.983979959919836, 43.98414228456914, 43.984304609218434, 43.98446693386773, 43.98462925851703, 43.98479158316633, 43.98495390781563, 43.985116232464925, 43.98527855711423, 43.98544088176352, 43.985603206412826, 43.98576553106212, 43.98592785571142, 43.98609018036072, 43.986252505010015, 43.98641482965932, 43.98657715430861, 43.986739478957915, 43.98690180360721, 43.98706412825651, 43.98722645290581, 43.987388777555104, 43.98755110220441, 43.9877134268537, 43.987875751503005, 43.9880380761523, 43.9882004008016, 43.9883627254509, 43.9885250501002, 43.988687374749496, 43.98884969939879, 43.989012024048094, 43.98917434869739, 43.98933667334669, 43.98949899799599, 43.98966132264529, 43.989823647294585, 43.98998597194389, 43.99014829659318, 43.99031062124248, 43.99047294589178, 43.99063527054108, 43.99079759519038, 43.990959919839675, 43.99112224448898, 43.99128456913827, 43.991446893787575, 43.99160921843687, 43.991771543086166, 43.99193386773547, 43.992096192384764, 43.99225851703407, 43.99242084168336, 43.992583166332665, 43.99274549098196, 43.99290781563126, 43.99307014028056, 43.993232464929854, 43.993394789579156, 43.99355711422845, 43.993719438877754, 43.99388176352705, 43.99404408817635, 43.99420641282565, 43.99436873747495, 43.994531062124246, 43.99469338677354, 43.994855711422844, 43.99501803607214, 43.99518036072144, 43.99534268537074, 43.99550501002004, 43.995667334669335, 43.99582965931864, 43.99599198396793, 43.99615430861723, 43.99631663326653, 43.996478957915826, 43.99664128256513, 43.996803607214424, 43.99696593186373, 43.99712825651302, 43.997290581162325, 43.99745290581162, 43.99761523046092, 43.99777755511022, 43.997939879759514, 43.998102204408816, 43.99826452905811, 43.998426853707414, 43.99858917835671, 43.99875150300601, 43.99891382765531, 43.99907615230461, 43.999238476953906, 43.9994008016032, 43.999563126252504, 43.9997254509018, 43.9998877755511, 44.0000501002004, 44.0002124248497, 44.000374749498995, 44.0005370741483, 44.00069939879759, 44.00086172344689, 44.00102404809619, 44.00118637274549, 44.00134869739479, 44.001511022044085, 44.00167334669339, 44.00183567134268, 44.001997995991985, 44.00216032064128, 44.002322645290576, 44.00248496993988, 44.002647294589174, 44.00280961923848, 44.00297194388777, 44.003134268537075, 44.00329659318637, 44.00345891783567, 44.00362124248497, 44.00378356713426, 44.003945891783566, 44.00410821643286, 44.004270541082164, 44.00443286573146, 44.00459519038076, 44.00475751503006, 44.00491983967936, 44.005082164328655, 44.00524448897795, 44.00540681362725, 44.00556913827655, 44.00573146292585, 44.00589378757515, 44.00605611222445, 44.006218436873745, 44.00638076152305, 44.00654308617234, 44.00670541082164, 44.00686773547094, 44.007030060120236, 44.00719238476954, 44.007354709418834, 44.00751703406814, 44.00767935871743, 44.007841683366735, 44.00800400801603, 44.008166332665326, 44.00832865731463, 44.008490981963924, 44.008653306613226, 44.00881563126252, 44.008977955911824, 44.00914028056112, 44.00930260521042, 44.00946492985972, 44.00962725450901, 44.009789579158316, 44.00995190380761, 44.010114228456914, 44.01027655310621, 44.01043887775551, 44.01060120240481, 44.01076352705411, 44.010925851703405, 44.0110881763527, 44.011250501002, 44.0114128256513, 44.0115751503006, 44.011737474949896, 44.0118997995992, 44.012062124248494, 44.0122244488978, 44.01238677354709, 44.01254909819639, 44.01271142284569, 44.012873747494986, 44.01303607214429, 44.013198396793584, 44.013360721442886, 44.01352304609218, 44.013685370741484, 44.01384769539078, 44.014010020040075, 44.01417234468938, 44.01433466933867, 44.014496993987976, 44.01465931863727, 44.014821643286574, 44.01498396793587, 44.01514629258517, 44.01530861723447, 44.01547094188376, 44.015633266533065, 44.01579559118236, 44.01595791583166, 44.01612024048096, 44.01628256513026, 44.01644488977956, 44.01660721442886, 44.016769539078155, 44.01693186372745, 44.01709418837675, 44.01725651302605, 44.01741883767535, 44.017581162324646, 44.01774348697395, 44.017905811623244, 44.01806813627255, 44.01823046092184, 44.01839278557114, 44.01855511022044, 44.018717434869735, 44.01887975951904, 44.01904208416833, 44.019204408817636, 44.01936673346693, 44.019529058116234, 44.01969138276553, 44.019853707414825, 44.02001603206413, 44.02017835671342, 44.020340681362725, 44.02050300601202, 44.02066533066132, 44.02082765531062, 44.02098997995992, 44.02115230460922, 44.02131462925851, 44.021476953907815, 44.02163927855711, 44.02180160320641, 44.02196392785571, 44.02212625250501, 44.022288577154306, 44.02245090180361, 44.022613226452904, 44.0227755511022, 44.0229378757515, 44.0231002004008, 44.0232625250501, 44.023424849699396, 44.0235871743487, 44.023749498997994, 44.023911823647296, 44.02407414829659, 44.02423647294589, 44.02439879759519, 44.024561122244485, 44.02472344689379, 44.02488577154308, 44.025048096192386, 44.02521042084168, 44.025372745490984, 44.02553507014028, 44.025697394789574, 44.02585971943888, 44.02602204408817, 44.026184368737475, 44.02634669338677, 44.02650901803607, 44.02667134268537, 44.02683366733467, 44.026995991983966, 44.02715831663326, 44.027320641282564, 44.02748296593186, 44.02764529058116, 44.02780761523046, 44.02796993987976, 44.028132264529056, 44.02829458917836, 44.028456913827654, 44.02861923847695, 44.02878156312625, 44.02894388777555, 44.02910621242485, 44.029268537074145, 44.02943086172345, 44.02959318637274, 44.029755511022046, 44.02991783567134, 44.03008016032064, 44.03024248496994, 44.030404809619235, 44.03056713426854, 44.03072945891783, 44.030891783567135, 44.03105410821643, 44.03121643286573, 44.03137875751503, 44.031541082164324, 44.03170340681363, 44.03186573146292, 44.032028056112225, 44.03219038076152, 44.03235270541082, 44.03251503006012, 44.03267735470942, 44.032839679358716, 44.03300200400801, 44.033164328657314, 44.03332665330661, 44.03348897795591, 44.03365130260521, 44.03381362725451, 44.033975951903805, 44.03413827655311, 44.0343006012024, 44.0344629258517, 44.034625250501, 44.0347875751503, 44.0349498997996, 44.035112224448895, 44.0352745490982, 44.03543687374749, 44.035599198396795, 44.03576152304609, 44.035923847695386, 44.03608617234469, 44.036248496993984, 44.03641082164329, 44.03657314629258, 44.036735470941885, 44.03689779559118, 44.03706012024048, 44.03722244488978, 44.037384769539074, 44.037547094188376, 44.03770941883767, 44.037871743486974, 44.03803406813627, 44.03819639278557, 44.03835871743487, 44.03852104208417, 44.038683366733466, 44.03884569138277, 44.039008016032064, 44.03917034068136, 44.03933266533066, 44.03949498997996, 44.03965731462926, 44.039819639278555, 44.03998196392786, 44.04014428857715, 44.040306613226456, 44.04046893787575, 44.04063126252505, 44.04079358717435, 44.040955911823644, 44.04111823647295, 44.04128056112224, 44.041442885771545, 44.04160521042084, 44.04176753507014, 44.04192985971944, 44.042092184368734, 44.042254509018036, 44.04241683366733, 44.042579158316634, 44.04274148296593, 44.04290380761523, 44.04306613226453, 44.04322845691383, 44.043390781563126, 44.04355310621242, 44.043715430861724, 44.04387775551102, 44.04404008016032, 44.04420240480962, 44.04436472945892, 44.044527054108215, 44.04468937875752, 44.04485170340681, 44.04501402805611, 44.04517635270541, 44.04533867735471, 44.04550100200401, 44.045663326653305, 44.04582565130261, 44.0459879759519, 44.046150300601205, 44.0463126252505, 44.046474949899796, 44.0466372745491, 44.046799599198394, 44.0469619238477, 44.04712424849699, 44.047286573146295, 44.04744889779559, 44.04761122244489, 44.04777354709419, 44.04793587174348, 44.048098196392786, 44.04826052104208, 44.048422845691384, 44.04858517034068, 44.04874749498998, 44.04890981963928, 44.04907214428858, 44.049234468937875, 44.04939679358717, 44.04955911823647, 44.04972144288577, 44.04988376753507, 44.05004609218437, 44.05020841683367, 44.050370741482965, 44.05053306613227, 44.05069539078156, 44.05085771543086, 44.05102004008016, 44.051182364729456, 44.05134468937876, 44.051507014028054, 44.05166933867736, 44.05183166332665, 44.051993987975955, 44.05215631262525, 44.052318637274546, 44.05248096192385, 44.052643286573144, 44.052805611222446, 44.05296793587174, 44.053130260521044, 44.05329258517034, 44.05345490981964, 44.05361723446894, 44.05377955911823, 44.053941883767536, 44.05410420841683, 44.054266533066134, 44.05442885771543, 44.05459118236473, 44.05475350701403, 44.05491583166333, 44.055078156312625, 44.05524048096192, 44.05540280561122, 44.05556513026052, 44.05572745490982, 44.05588977955912, 44.05605210420842, 44.056214428857714, 44.05637675350702, 44.05653907815631, 44.05670140280561, 44.05686372745491, 44.057026052104206, 44.05718837675351, 44.057350701402804, 44.057513026052106, 44.0576753507014, 44.057837675350704, 44.058])
+              .range(['#0000ffff', '#0000ffff', '#0100feff', '#0100feff', '#0200fdff', '#0200fdff', '#0300fcff', '#0300fcff', '#0400fbff', '#0400fbff', '#0500faff', '#0500faff', '#0600f9ff', '#0600f9ff', '#0700f8ff', '#0700f8ff', '#0800f7ff', '#0800f7ff', '#0900f6ff', '#0900f6ff', '#0a00f5ff', '#0a00f5ff', '#0b00f4ff', '#0b00f4ff', '#0c00f3ff', '#0c00f3ff', '#0d00f2ff', '#0d00f2ff', '#0e00f1ff', '#0e00f1ff', '#0f00f0ff', '#0f00f0ff', '#1000efff', '#1000efff', '#1100eeff', '#1100eeff', '#1200edff', '#1200edff', '#1300ecff', '#1400ebff', '#1400ebff', '#1500eaff', '#1500eaff', '#1600e9ff', '#1600e9ff', '#1700e8ff', '#1700e8ff', '#1800e7ff', '#1800e7ff', '#1900e6ff', '#1900e6ff', '#1a00e5ff', '#1a00e5ff', '#1b00e4ff', '#1b00e4ff', '#1c00e3ff', '#1c00e3ff', '#1d00e2ff', '#1d00e2ff', '#1e00e1ff', '#1e00e1ff', '#1f00e0ff', '#1f00e0ff', '#2000dfff', '#2000dfff', '#2100deff', '#2100deff', '#2200ddff', '#2200ddff', '#2300dcff', '#2300dcff', '#2400dbff', '#2400dbff', '#2500daff', '#2500daff', '#2600d9ff', '#2600d9ff', '#2700d8ff', '#2800d7ff', '#2800d7ff', '#2900d6ff', '#2900d6ff', '#2a00d5ff', '#2a00d5ff', '#2b00d4ff', '#2b00d4ff', '#2c00d3ff', '#2c00d3ff', '#2d00d2ff', '#2d00d2ff', '#2e00d1ff', '#2e00d1ff', '#2f00d0ff', '#2f00d0ff', '#3000cfff', '#3000cfff', '#3100ceff', '#3100ceff', '#3200cdff', '#3200cdff', '#3300ccff', '#3300ccff', '#3400cbff', '#3400cbff', '#3500caff', '#3500caff', '#3600c9ff', '#3600c9ff', '#3700c8ff', '#3700c8ff', '#3800c7ff', '#3800c7ff', '#3900c6ff', '#3900c6ff', '#3a00c5ff', '#3a00c5ff', '#3b00c4ff', '#3c00c3ff', '#3c00c3ff', '#3d00c2ff', '#3d00c2ff', '#3e00c1ff', '#3e00c1ff', '#3f00c0ff', '#3f00c0ff', '#4000bfff', '#4000bfff', '#4100beff', '#4100beff', '#4200bdff', '#4200bdff', '#4300bcff', '#4300bcff', '#4400bbff', '#4400bbff', '#4500baff', '#4500baff', '#4600b9ff', '#4600b9ff', '#4700b8ff', '#4700b8ff', '#4800b7ff', '#4800b7ff', '#4900b6ff', '#4900b6ff', '#4a00b5ff', '#4a00b5ff', '#4b00b4ff', '#4b00b4ff', '#4c00b3ff', '#4c00b3ff', '#4d00b2ff', '#4d00b2ff', '#4e00b1ff', '#4f00b0ff', '#4f00b0ff', '#5000afff', '#5000afff', '#5100aeff', '#5100aeff', '#5200adff', '#5200adff', '#5300acff', '#5300acff', '#5400abff', '#5400abff', '#5500aaff', '#5500aaff', '#5600a9ff', '#5600a9ff', '#5700a8ff', '#5700a8ff', '#5800a7ff', '#5800a7ff', '#5900a6ff', '#5900a6ff', '#5a00a5ff', '#5a00a5ff', '#5b00a4ff', '#5b00a4ff', '#5c00a3ff', '#5c00a3ff', '#5d00a2ff', '#5d00a2ff', '#5e00a1ff', '#5e00a1ff', '#5f00a0ff', '#5f00a0ff', '#60009fff', '#60009fff', '#61009eff', '#61009eff', '#62009dff', '#63009cff', '#63009cff', '#64009bff', '#64009bff', '#65009aff', '#65009aff', '#660099ff', '#660099ff', '#670098ff', '#670098ff', '#680097ff', '#680097ff', '#690096ff', '#690096ff', '#6a0095ff', '#6a0095ff', '#6b0094ff', '#6b0094ff', '#6c0093ff', '#6c0093ff', '#6d0092ff', '#6d0092ff', '#6e0091ff', '#6e0091ff', '#6f0090ff', '#6f0090ff', '#70008fff', '#70008fff', '#71008eff', '#71008eff', '#72008dff', '#72008dff', '#73008cff', '#73008cff', '#74008bff', '#74008bff', '#75008aff', '#75008aff', '#760089ff', '#770088ff', '#770088ff', '#780087ff', '#780087ff', '#790086ff', '#790086ff', '#7a0085ff', '#7a0085ff', '#7b0084ff', '#7b0084ff', '#7c0083ff', '#7c0083ff', '#7d0082ff', '#7d0082ff', '#7e0081ff', '#7e0081ff', '#7f0080ff', '#7f0080ff', '#80007fff', '#80007fff', '#81007eff', '#81007eff', '#82007dff', '#82007dff', '#83007cff', '#83007cff', '#84007bff', '#84007bff', '#85007aff', '#85007aff', '#860079ff', '#860079ff', '#870078ff', '#870078ff', '#880077ff', '#880077ff', '#890076ff', '#8a0075ff', '#8a0075ff', '#8b0074ff', '#8b0074ff', '#8c0073ff', '#8c0073ff', '#8d0072ff', '#8d0072ff', '#8e0071ff', '#8e0071ff', '#8f0070ff', '#8f0070ff', '#90006fff', '#90006fff', '#91006eff', '#91006eff', '#92006dff', '#92006dff', '#93006cff', '#93006cff', '#94006bff', '#94006bff', '#95006aff', '#95006aff', '#960069ff', '#960069ff', '#970068ff', '#970068ff', '#980067ff', '#980067ff', '#990066ff', '#990066ff', '#9a0065ff', '#9a0065ff', '#9b0064ff', '#9b0064ff', '#9c0063ff', '#9c0063ff', '#9d0062ff', '#9e0061ff', '#9e0061ff', '#9f0060ff', '#9f0060ff', '#a0005fff', '#a0005fff', '#a1005eff', '#a1005eff', '#a2005dff', '#a2005dff', '#a3005cff', '#a3005cff', '#a4005bff', '#a4005bff', '#a5005aff', '#a5005aff', '#a60059ff', '#a60059ff', '#a70058ff', '#a70058ff', '#a80057ff', '#a80057ff', '#a90056ff', '#a90056ff', '#aa0055ff', '#aa0055ff', '#ab0054ff', '#ab0054ff', '#ac0053ff', '#ac0053ff', '#ad0052ff', '#ad0052ff', '#ae0051ff', '#ae0051ff', '#af0050ff', '#af0050ff', '#b0004fff', '#b0004fff', '#b1004eff', '#b2004dff', '#b2004dff', '#b3004cff', '#b3004cff', '#b4004bff', '#b4004bff', '#b5004aff', '#b5004aff', '#b60049ff', '#b60049ff', '#b70048ff', '#b70048ff', '#b80047ff', '#b80047ff', '#b90046ff', '#b90046ff', '#ba0045ff', '#ba0045ff', '#bb0044ff', '#bb0044ff', '#bc0043ff', '#bc0043ff', '#bd0042ff', '#bd0042ff', '#be0041ff', '#be0041ff', '#bf0040ff', '#bf0040ff', '#c0003fff', '#c0003fff', '#c1003eff', '#c1003eff', '#c2003dff', '#c2003dff', '#c3003cff', '#c3003cff', '#c4003bff', '#c5003aff', '#c5003aff', '#c60039ff', '#c60039ff', '#c70038ff', '#c70038ff', '#c80037ff', '#c80037ff', '#c90036ff', '#c90036ff', '#ca0035ff', '#ca0035ff', '#cb0034ff', '#cb0034ff', '#cc0033ff', '#cc0033ff', '#cd0032ff', '#cd0032ff', '#ce0031ff', '#ce0031ff', '#cf0030ff', '#cf0030ff', '#d0002fff', '#d0002fff', '#d1002eff', '#d1002eff', '#d2002dff', '#d2002dff', '#d3002cff', '#d3002cff', '#d4002bff', '#d4002bff', '#d5002aff', '#d5002aff', '#d60029ff', '#d60029ff', '#d70028ff', '#d70028ff', '#d80027ff', '#d90026ff', '#d90026ff', '#da0025ff', '#da0025ff', '#db0024ff', '#db0024ff', '#dc0023ff', '#dc0023ff', '#dd0022ff', '#dd0022ff', '#de0021ff', '#de0021ff', '#df0020ff', '#df0020ff', '#e0001fff', '#e0001fff', '#e1001eff', '#e1001eff', '#e2001dff', '#e2001dff', '#e3001cff', '#e3001cff', '#e4001bff', '#e4001bff', '#e5001aff', '#e5001aff', '#e60019ff', '#e60019ff', '#e70018ff', '#e70018ff', '#e80017ff', '#e80017ff', '#e90016ff', '#e90016ff', '#ea0015ff', '#ea0015ff', '#eb0014ff', '#eb0014ff', '#ec0013ff', '#ed0012ff', '#ed0012ff', '#ee0011ff', '#ee0011ff', '#ef0010ff', '#ef0010ff', '#f0000fff', '#f0000fff', '#f1000eff', '#f1000eff', '#f2000dff', '#f2000dff', '#f3000cff', '#f3000cff', '#f4000bff', '#f4000bff', '#f5000aff', '#f5000aff', '#f60009ff', '#f60009ff', '#f70008ff', '#f70008ff', '#f80007ff', '#f80007ff', '#f90006ff', '#f90006ff', '#fa0005ff', '#fa0005ff', '#fb0004ff', '#fb0004ff', '#fc0003ff', '#fc0003ff', '#fd0002ff', '#fd0002ff', '#fe0001ff', '#fe0001ff', '#ff0000ff', '#ff0000ff']);
+    
+
+    color_map_79fffbaec4178be577c1669ca3e0c415.x = d3.scale.linear()
+              .domain([43.977, 44.058])
+              .range([0, 450 - 50]);
+
+    color_map_79fffbaec4178be577c1669ca3e0c415.legend = L.control({position: 'topright'});
+    color_map_79fffbaec4178be577c1669ca3e0c415.legend.onAdd = function (map) {var div = L.DomUtil.create('div', 'legend'); return div};
+    color_map_79fffbaec4178be577c1669ca3e0c415.legend.addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+
+    color_map_79fffbaec4178be577c1669ca3e0c415.xAxis = d3.svg.axis()
+        .scale(color_map_79fffbaec4178be577c1669ca3e0c415.x)
+        .orient("top")
+        .tickSize(1)
+        .tickValues([43.977, 44.058]);
+
+    color_map_79fffbaec4178be577c1669ca3e0c415.svg = d3.select(".legend.leaflet-control").append("svg")
+        .attr("id", 'legend')
+        .attr("width", 450)
+        .attr("height", 40);
+
+    color_map_79fffbaec4178be577c1669ca3e0c415.g = color_map_79fffbaec4178be577c1669ca3e0c415.svg.append("g")
+        .attr("class", "key")
+        .attr("fill", "black")
+        .attr("transform", "translate(25,16)");
+
+    color_map_79fffbaec4178be577c1669ca3e0c415.g.selectAll("rect")
+        .data(color_map_79fffbaec4178be577c1669ca3e0c415.color.range().map(function(d, i) {
+          return {
+            x0: i ? color_map_79fffbaec4178be577c1669ca3e0c415.x(color_map_79fffbaec4178be577c1669ca3e0c415.color.domain()[i - 1]) : color_map_79fffbaec4178be577c1669ca3e0c415.x.range()[0],
+            x1: i < color_map_79fffbaec4178be577c1669ca3e0c415.color.domain().length ? color_map_79fffbaec4178be577c1669ca3e0c415.x(color_map_79fffbaec4178be577c1669ca3e0c415.color.domain()[i]) : color_map_79fffbaec4178be577c1669ca3e0c415.x.range()[1],
+            z: d
+          };
+        }))
+      .enter().append("rect")
+        .attr("height", 40 - 30)
+        .attr("x", function(d) { return d.x0; })
+        .attr("width", function(d) { return d.x1 - d.x0; })
+        .style("fill", function(d) { return d.z; });
+
+    color_map_79fffbaec4178be577c1669ca3e0c415.g.call(color_map_79fffbaec4178be577c1669ca3e0c415.xAxis).append("text")
+        .attr("class", "caption")
+        .attr("y", 21)
+        .attr("fill", "black")
+        .text("Altitude (m\u00e8tres)");
+    
+            var marker_da35882946b0019ce73d2f1d086db728 = L.marker(
+                [7.529737916666667, 80.44063783333334],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_81b7cee797ba4beac568f6c4d243acee = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e1\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_da35882946b0019ce73d2f1d086db728.bindTooltip(
+                `<div>
+                     Point 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_da35882946b0019ce73d2f1d086db728.setIcon(div_icon_81b7cee797ba4beac568f6c4d243acee);
+            
+    
+            var marker_a7ecf923fee23ece99677f80ddd51b16 = L.marker(
+                [7.529833472222222, 80.44062613888889],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_ddf92150b8a58cfccc2da605a0ddfa1c = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e2\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_a7ecf923fee23ece99677f80ddd51b16.bindTooltip(
+                `<div>
+                     Point 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a7ecf923fee23ece99677f80ddd51b16.setIcon(div_icon_ddf92150b8a58cfccc2da605a0ddfa1c);
+            
+    
+            var marker_4f415ba7af5f8a40d81d842deb4d7c25 = L.marker(
+                [7.5299307777777775, 80.44061388888889],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_b99b24386e195b55bc9cded197af86e9 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e3\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_4f415ba7af5f8a40d81d842deb4d7c25.bindTooltip(
+                `<div>
+                     Point 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4f415ba7af5f8a40d81d842deb4d7c25.setIcon(div_icon_b99b24386e195b55bc9cded197af86e9);
+            
+    
+            var marker_0f7f2705daf0fc019d717f8d054dedc6 = L.marker(
+                [7.529977388888889, 80.44060780555556],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_6a52c2be6652bb2ec8c1ad1185dc0158 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e4\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_0f7f2705daf0fc019d717f8d054dedc6.bindTooltip(
+                `<div>
+                     Point 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0f7f2705daf0fc019d717f8d054dedc6.setIcon(div_icon_6a52c2be6652bb2ec8c1ad1185dc0158);
+            
+    
+            var marker_be3337e625ea4f1d96684edf78f0a615 = L.marker(
+                [7.529881861111111, 80.44061980555556],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_249f305aafb28b942001e6884d8ad21d = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e5\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_be3337e625ea4f1d96684edf78f0a615.bindTooltip(
+                `<div>
+                     Point 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_be3337e625ea4f1d96684edf78f0a615.setIcon(div_icon_249f305aafb28b942001e6884d8ad21d);
+            
+    
+            var marker_6c0a94f3867b3e496601e11d737e7bad = L.marker(
+                [7.52978475, 80.44063241666667],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_937f9ed35875c248915a8565d5d574aa = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e6\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_6c0a94f3867b3e496601e11d737e7bad.bindTooltip(
+                `<div>
+                     Point 6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6c0a94f3867b3e496601e11d737e7bad.setIcon(div_icon_937f9ed35875c248915a8565d5d574aa);
+            
+    
+            var marker_dbd0204023165ea4a7a31d948a8a7bcd = L.marker(
+                [7.530025916666666, 80.44060188888889],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_f7a342afabc87adb5e60c55e0711f4e0 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e7\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_dbd0204023165ea4a7a31d948a8a7bcd.bindTooltip(
+                `<div>
+                     Point 7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dbd0204023165ea4a7a31d948a8a7bcd.setIcon(div_icon_f7a342afabc87adb5e60c55e0711f4e0);
+            
+    
+            var marker_f70237d64c8f30ca33f64d4afae929b2 = L.marker(
+                [7.530048083333333, 80.44050580555556],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_982ebcd58ff79e4fec9b4223f9465e84 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e8\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_f70237d64c8f30ca33f64d4afae929b2.bindTooltip(
+                `<div>
+                     Point 8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f70237d64c8f30ca33f64d4afae929b2.setIcon(div_icon_982ebcd58ff79e4fec9b4223f9465e84);
+            
+    
+            var marker_ceccb89f03966acf8de90cd0321eb038 = L.marker(
+                [7.530068555555555, 80.44058727777778],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_4279c47dedf0bef454fc0443c9d760d5 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e9\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_ceccb89f03966acf8de90cd0321eb038.bindTooltip(
+                `<div>
+                     Point 9
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ceccb89f03966acf8de90cd0321eb038.setIcon(div_icon_4279c47dedf0bef454fc0443c9d760d5);
+            
+    
+            var marker_45edbb572c501d78e6eb552e2b5e46f4 = L.marker(
+                [7.530000416666667, 80.44050819444445],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_3db604f1dfe4c0beec727683cc199105 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e10\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_45edbb572c501d78e6eb552e2b5e46f4.bindTooltip(
+                `<div>
+                     Point 10
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_45edbb572c501d78e6eb552e2b5e46f4.setIcon(div_icon_3db604f1dfe4c0beec727683cc199105);
+            
+    
+            var marker_c851ae7a2e8831bafa98f4b1cc714b09 = L.marker(
+                [7.530072972222222, 80.44054094444445],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_3a4349c23d79da8fef5db3d08945cc0a = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e11\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_c851ae7a2e8831bafa98f4b1cc714b09.bindTooltip(
+                `<div>
+                     Point 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c851ae7a2e8831bafa98f4b1cc714b09.setIcon(div_icon_3a4349c23d79da8fef5db3d08945cc0a);
+            
+    
+            var marker_2e59e033b129a9a781f5f77dcadd94a4 = L.marker(
+                [7.529903388888889, 80.44051936111111],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_004a9d1fb9a7404bc7fb972d74ffdf78 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e12\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_2e59e033b129a9a781f5f77dcadd94a4.bindTooltip(
+                `<div>
+                     Point 12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2e59e033b129a9a781f5f77dcadd94a4.setIcon(div_icon_004a9d1fb9a7404bc7fb972d74ffdf78);
+            
+    
+            var marker_804a0179d54f7b8053bb5d2a6a5c7996 = L.marker(
+                [7.529808333333333, 80.44053075000001],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_9dce1b6880cf03da416b9c877adeba57 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e13\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_804a0179d54f7b8053bb5d2a6a5c7996.bindTooltip(
+                `<div>
+                     Point 13
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_804a0179d54f7b8053bb5d2a6a5c7996.setIcon(div_icon_9dce1b6880cf03da416b9c877adeba57);
+            
+    
+            var marker_27e2a134f087018f0cd416aff993bb0c = L.marker(
+                [7.529951777777778, 80.44051380555555],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_bcff9b25fe1a2fe1914a2eaa1bf0e1f9 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e14\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_27e2a134f087018f0cd416aff993bb0c.bindTooltip(
+                `<div>
+                     Point 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_27e2a134f087018f0cd416aff993bb0c.setIcon(div_icon_bcff9b25fe1a2fe1914a2eaa1bf0e1f9);
+            
+    
+            var marker_67227bb246a8c841737351643897d3e3 = L.marker(
+                [7.5297236666666665, 80.44054],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_695c2101e1d8255bac1b3e88494ade62 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e15\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_67227bb246a8c841737351643897d3e3.bindTooltip(
+                `<div>
+                     Point 15
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_67227bb246a8c841737351643897d3e3.setIcon(div_icon_695c2101e1d8255bac1b3e88494ade62);
+            
+    
+            var marker_94df25eba6b509d426a2cbfaf26e48b1 = L.marker(
+                [7.5298568333333336, 80.44052486111111],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_4594ca1be3a1d7e73d2da0b606fdf863 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e16\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_94df25eba6b509d426a2cbfaf26e48b1.bindTooltip(
+                `<div>
+                     Point 16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_94df25eba6b509d426a2cbfaf26e48b1.setIcon(div_icon_4594ca1be3a1d7e73d2da0b606fdf863);
+            
+    
+            var marker_b41eb89e876994cceeaabbea0a561961 = L.marker(
+                [7.529760444444444, 80.44053652777778],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var div_icon_6ab6517c1cd440f5a5ce983ac2fbdf92 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 12pt; font-weight: bold; color: black; text-shadow: 1px 1px white;\"\u003e17\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+            marker_b41eb89e876994cceeaabbea0a561961.bindTooltip(
+                `<div>
+                     Point 17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b41eb89e876994cceeaabbea0a561961.setIcon(div_icon_6ab6517c1cd440f5a5ce983ac2fbdf92);
+            
+    
+            var marker_cfbc8d85efff08c586364578aadbe47c = L.marker(
+                [7.529737916666667, 80.44063783333334],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var icon_5f266f8d422e9df2184f36a0cbfa1e9b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "play-circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [30, 30],
+}
+            );
+        
+    
+            marker_cfbc8d85efff08c586364578aadbe47c.bindTooltip(
+                `<div>
+                     🟢 DÉPART
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cfbc8d85efff08c586364578aadbe47c.setIcon(icon_5f266f8d422e9df2184f36a0cbfa1e9b);
+            
+    
+            var marker_9ae3d96c4509a9bf48dbd3c373cc9f40 = L.marker(
+                [7.529760444444444, 80.44053652777778],
+                {
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var icon_11dc7a8a26aecbbe8d733c37984a9302 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "stop-circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+  "iconSize": [30, 30],
+}
+            );
+        
+    
+            marker_9ae3d96c4509a9bf48dbd3c373cc9f40.bindTooltip(
+                `<div>
+                     🔴 ARRIVÉE
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9ae3d96c4509a9bf48dbd3c373cc9f40.setIcon(icon_11dc7a8a26aecbbe8d733c37984a9302);
+            
+    
+            var measure_control_43fa33c2b62cd2f84bf45953c6fea347 = new L.Control.Measure(
+                {
+  "position": "topleft",
+  "primaryLengthUnit": "meters",
+  "secondaryLengthUnit": "kilometers",
+  "primaryAreaUnit": "sqmeters",
+  "secondaryAreaUnit": "acres",
+});
+            map_737cbdda7707d0849d9a9c8218cfb4c8.addControl(measure_control_43fa33c2b62cd2f84bf45953c6fea347);
+
+            // Workaround for using this plugin with Leaflet>=1.8.0
+            // https://github.com/ljagis/leaflet-measure/issues/171
+            L.Control.Measure.include({
+                _setCaptureMarkerIcon: function () {
+                    // disable autopan
+                    this._captureMarker.options.autoPanOnFocus = false;
+                    // default function
+                    this._captureMarker.setIcon(
+                        L.divIcon({
+                            iconSize: this._map.getSize().multiplyBy(2)
+                        })
+                    );
+                },
+            });
+
+        
+    
+            var tile_layer_c6488bf2c826b6f2d4ad59fb772648cc = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detect_retina": false, "max_native_zoom": 19, "max_zoom": 19, "min_zoom": 0, "no_wrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+            var mini_map_e730dce00bc4a3a7200081d811fd3ad0 = new L.Control.MiniMap(
+                tile_layer_c6488bf2c826b6f2d4ad59fb772648cc,
+                {
+  "position": "bottomright",
+  "width": 150,
+  "height": 150,
+  "collapsedWidth": 25,
+  "collapsedHeight": 25,
+  "zoomLevelOffset": -5,
+  "centerFixed": false,
+  "zoomAnimation": false,
+  "toggleDisplay": true,
+  "autoToggleDisplay": false,
+  "minimized": false,
+}
+            );
+            map_737cbdda7707d0849d9a9c8218cfb4c8.addControl(mini_map_e730dce00bc4a3a7200081d811fd3ad0);
+        
+    
+            L.control.fullscreen(
+                {
+  "position": "topright",
+  "title": "Full Screen",
+  "titleCancel": "Exit Full Screen",
+  "forceSeparateButton": false,
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+        
+    
+            var layer_control_ebf1f89ab27ee4fa737c04428c1406a4_layers = {
+                base_layers : {
+                    "\ud83d\udef0 Hybride (routes + satellite)" : tile_layer_4cc9dd1fa92d6083c874a20937355831,
+                    "\ud83d\udef0 Satellite pur" : tile_layer_3173ae0eda5f44453d62362baae257dc,
+                    "\ud83c\udf0d ESRI Satellite" : tile_layer_9bcaf45fabf0069f6353ce81aba6a6ef,
+                    "\ud83d\uddfa Plan OSM" : tile_layer_c243bce0e61c2f49630a583eea5b4765,
+                },
+                overlays :  {
+                    "\ud83d\udcf7 Positions des cam\u00e9ras" : marker_cluster_6348814d6742e68d37b6571f52ef90c9,
+                },
+            };
+            let layer_control_ebf1f89ab27ee4fa737c04428c1406a4 = L.control.layers(
+                layer_control_ebf1f89ab27ee4fa737c04428c1406a4_layers.base_layers,
+                layer_control_ebf1f89ab27ee4fa737c04428c1406a4_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_737cbdda7707d0849d9a9c8218cfb4c8);
+
+        
+</script>
+</html>

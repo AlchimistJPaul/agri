@@ -1,0 +1,27 @@
+{
+  "NDVI": {
+    "irrigation": {
+      "seuils": [-0.001, 0.2, 0.4, 0.6],
+      "valeurs": [0.0, 2.0, 4.0, 6.0, 8.0],
+      "labels": ["Sol nu / eau", "Très faible", "Faible", "Moyen", "Élevé"]
+    },
+    "nitrogen": {
+      "seuils": [-0.001, 0.2, 0.4, 0.6],
+      "valeurs": [0, 120, 80, 40, 20],
+      "labels": ["Aucun apport", "Déficit sévère", "Déficit modéré", "Faible besoin", "Très faible besoin"]
+    }
+  },
+  "GNDVI": {
+    "irrigation": {
+      "seuils": [0.2, 0.4, 0.6, 0.8],
+      "valeurs": [0.0, 2.0, 4.0, 6.0, 8.0],
+      "labels": ["Sol nu", "Faible", "Moyen", "Bon", "Très bon"]
+    },
+    "nitrogen": {
+      "seuils": [0.2, 0.4, 0.6, 0.8],
+      "valeurs": [0, 100, 60, 30, 15],
+      "labels": ["Aucun", "Déficit", "Modéré", "Faible", "Très faible"]
+    }
+  }
+  // ... autres indices
+}

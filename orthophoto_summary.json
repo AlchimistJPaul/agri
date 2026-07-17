@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "path": "C:\\Users\\paul\\Downloads\\tiff.tif",
+    "width": 7182,
+    "height": 9302,
+    "count_bands": 8,
+    "crs": "EPSG:4326",
+    "transform": [
+      80.44026620758504,
+      8.214939999961064e-08,
+      0.0,
+      7.530303135396788,
+      0.0,
+      -8.198040000003708e-08
+    ],
+    "dtype": "uint16",
+    "nodata": null,
+    "driver": "GTiff"
+  },
+  "bands": [
+    {
+      "band_index": 1,
+      "stats_sampled": {
+        "min": 6472.0,
+        "max": 65535.0,
+        "mean": 37794.734375,
+        "std": 19245.0703125,
+        "p1": 13506.0,
+        "p99": 65535.0,
+        "valid_count": 825132
+      },
+      "dtype_on_disk": "uint16"
+    },
+    {
+      "band_index": 2,
+      "stats_sampled": {
+        "min": 6717.0,
+        "max": 65535.0,
+        "mean": 41430.27734375,
+        "std": 16500.568359375,
+        "p1": 17367.0,
+        "p99": 65535.0,
+        "valid_count": 825132
+      },
+      "dtype_on_disk": "uint16"
+    },
+    {
+      "band_index": 3,
+      "stats_sampled": {
+        "min": 2017.0,
+        "max": 65535.0,
+        "mean": 28574.9296875,
+        "std": 23978.291015625,
+        "p1": 6093.0,
+        "p99": 65535.0,
+        "valid_count": 825132
+      },
+      "dtype_on_disk": "uint16"
+    },
+    {
+      "band_index": 4,
+      "stats_sampled": {
+        "min": 3507.0,
+        "max": 65535.0,
+        "mean": 29273.181640625,
+        "std": 23262.240234375,
+        "p1": 7159.0,
+        "p99": 65535.0,
+        "valid_count": 825132
+      },
+      "dtype_on_disk": "uint16"
+    },
+    {
+      "band_index": 5,
+      "stats_sampled": {
+        "min": 2509.0,
+        "max": 65535.0,
+        "mean": 25900.228515625,
+        "std": 25546.87890625,
+        "p1": 4137.0,
+        "p99": 65535.0,
+        "valid_count": 825132
+      },
+      "dtype_on_disk": "uint16"
+    },
+    {
+      "band_index": 6,
+      "stats_sampled": {
+        "min": 3270.0,
+        "max": 65535.0,
+        "mean": 31161.251953125,
+        "std": 22048.345703125,
+        "p1": 8187.0,
+        "p99": 65535.0,
+        "valid_count": 825132
+      },
+      "dtype_on_disk": "uint16"
+    },
+    {
+      "band_index": 7,
+      "stats_sampled": {
+        "min": 3259.0,
+        "max": 65535.0,
+        "mean": 30591.54296875,
+        "std": 22386.794921875,
+        "p1": 6546.0,
+        "p99": 65535.0,
+        "valid_count": 825132
+      },
+      "dtype_on_disk": "uint16"
+    },
+    {
+      "band_index": 8,
+      "stats_sampled": {
+        "min": 0.0,
+        "max": 65535.0,
+        "mean": 46782.890625,
+        "std": 29566.494140625,
+        "p1": 0.0,
+        "p99": 65535.0,
+        "valid_count": 825132
+      },
+      "dtype_on_disk": "uint16"
+    }
+  ]
+}
